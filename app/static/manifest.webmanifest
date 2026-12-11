@@ -1,0 +1,10 @@
+{
+  "name": "SAHAYA AI",
+  "short_name": "SAHAYA",
+  "description": "Pilgrim assistance and volunteer coordination",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070b17",
+  "theme_color": "#070b17",
+  "icons": [{ "src": "/static/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

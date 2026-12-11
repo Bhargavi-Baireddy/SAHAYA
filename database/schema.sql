@@ -1,0 +1,2 @@
+-- Reference schema. The application creates its SQLite database automatically.
+-- Demo data is seeded on first startup. Do not use demo credentials in production.
